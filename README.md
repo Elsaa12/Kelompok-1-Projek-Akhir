@@ -1,5 +1,7 @@
 # Kelompok 1 - Computer Vision Lanjut
 
+Dosen Pengampu      : Wahyono, S. Kom., Ph.D. 
+
 ### Anggota Kelompok
 
 1. Elsa Aiziyah — 25/572243/PPA/07187
@@ -7,3 +9,8 @@
 3. Serly Eldina — 26/589324/PPA/07352
 
 Akses output di sini: https://drive.google.com/file/d/16l4U_BClgoYKGI5VfVNOFkFJdMYhjWA4/view?usp=sharing
+Akses model di sini : https://drive.google.com/file/d/1EBESjpzTbXWrYXmBjkdZqj78bHde0mYk/view?usp=sharing
+
+Sumber Data         
+UA-DETRAC           : https://www.kaggle.com/datasets/bratjay/ua-detrac-orig
+CCTV Indonesia      : https://github.com/hardianjusuf/Traffic-Counting-and-Density-Forecasting-using-YOLOv12-and-BiLSTM
